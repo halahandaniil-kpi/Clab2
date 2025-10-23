@@ -1,0 +1,8 @@
+../Core/Src/main.c:58:6:Pattern1_Wave	3
+../Core/Src/main.c:72:6:Pattern2_BlinkAll	1
+../Core/Src/main.c:80:6:Pattern3_Circle	2
+../Core/Src/main.c:89:6:Pattern4_Alternating	1
+../Core/Src/main.c:105:5:main	6
+../Core/Src/main.c:162:6:SystemClock_Config	3
+../Core/Src/main.c:204:13:MX_GPIO_Init	1
+../Core/Src/main.c:237:6:Error_Handler	1
